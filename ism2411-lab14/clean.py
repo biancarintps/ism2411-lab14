@@ -1,3 +1,7 @@
+#1) Filling the missing quantity_sold with the mean felt the most unclear to me. The mean isn't a real order amount so I'd want to know why the values were missing before deciding whether to fill or drop them.
+#2) Yes, I think someone who didn't know the dataset would understand my comments because they explain why I made each decision. Maybe I would add more comments explaining why and what I did. 
+#3) I didn't expect the 9,999 in quantity_sold because the median was only 3. Those rows made the average revenue look much higher than it really was.
+
 # ---- Exercise 1-----
 import pandas as pd
 
